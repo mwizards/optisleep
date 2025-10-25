@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 13% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 13% 13%;
+
+    --primary: 220 13% 13%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 13% 95%;
+    --secondary-foreground: 220 13% 13%;
+
+    --muted: 220 13% 96%;
+    --muted-foreground: 220 9% 46%;
+
+    --accent: 16 100% 66%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 220 13% 13%;
+
+    --radius: 0.5rem;
+
+    /* Premium PDP Brand Colors - Inspired by Timeline/Codeage */
+    --brand-cream: 30 20% 97%;
+    --brand-sand: 32 18% 92%;
+    --brand-tan: 28 15% 85%;
+    --brand-earth: 25 22% 42%;
+    --brand-forest: 160 30% 25%;
+    --brand-sage: 145 15% 55%;
+    --brand-terracotta: 16 65% 55%;
+    --brand-gold: 42 88% 55%;
+
+    /* Premium Neutrals */
+    --neutral-50: 30 8% 98%;
+    --neutral-100: 30 8% 96%;
+    --neutral-200: 30 6% 92%;
+    --neutral-300: 28 5% 84%;
+    --neutral-400: 27 4% 66%;
+    --neutral-500: 26 4% 48%;
+    --neutral-600: 25 5% 35%;
+    --neutral-700: 24 6% 25%;
+    --neutral-800: 23 7% 16%;
+    --neutral-900: 22 8% 10%;
+
+    /* Premium Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(30 20% 97%), hsl(32 18% 92%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(30 8% 98%));
+    --gradient-cta: linear-gradient(135deg, hsl(16 65% 55%), hsl(16 75% 48%));
+    --gradient-benefits: radial-gradient(circle at top right, hsl(145 15% 55% / 0.08), transparent 60%);
+    --gradient-timeline: linear-gradient(180deg, hsl(160 30% 25% / 0.02), transparent);
+    --gradient-trust: linear-gradient(90deg, hsl(42 88% 55% / 0.1), transparent);
+
+    /* Premium Shadows */
+    --shadow-soft: 0 1px 3px hsl(25 22% 42% / 0.04), 0 1px 2px hsl(25 22% 42% / 0.06);
+    --shadow-card: 0 4px 16px hsl(25 22% 42% / 0.06), 0 2px 4px hsl(25 22% 42% / 0.04);
+    --shadow-cta: 0 12px 32px hsl(16 65% 55% / 0.24), 0 4px 8px hsl(16 65% 55% / 0.16);
+    --shadow-hover: 0 8px 24px hsl(25 22% 42% / 0.08), 0 2px 6px hsl(25 22% 42% / 0.06);
+    --shadow-glass: inset 0 1px 0 hsl(0 0% 100% / 0.1), 0 1px 2px hsl(25 22% 42% / 0.04);
+
+    /* Typography Scale */
+    --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+    --text-xs: 0.75rem;    /* 12px */
+    --text-sm: 0.875rem;   /* 14px */
+    --text-base: 1rem;     /* 16px */
+    --text-lg: 1.125rem;   /* 18px */
+    --text-xl: 1.25rem;    /* 20px */
+    --text-2xl: 1.5rem;    /* 24px */
+    --text-3xl: 1.875rem;  /* 30px */
+    --text-4xl: 2.25rem;   /* 36px */
+    --text-5xl: 3rem;      /* 48px */
+    --text-6xl: 3.75rem;   /* 60px */
+    --text-7xl: 4.5rem;    /* 72px */
+
+    /* Spacing Scale */
+    --space-section: 8rem;      /* 128px */
+    --space-section-sm: 6rem;   /* 96px */
+    --space-container: 1.5rem;  /* 24px */
+    --space-grid: 2rem;         /* 32px */
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5% 26%;
+    --sidebar-primary: 240 6% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 5% 96%;
+    --sidebar-accent-foreground: 240 6% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 253 91% 58%;
+  }
+
+  .dark {
+    --background: 220 13% 9%;
+    --foreground: 0 0% 98%;
+
+    --card: 220 13% 11%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 220 13% 11%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 220 13% 13%;
+
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 9% 65%;
+
+    --accent: 16 100% 66%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 220 13% 18%;
+    --input: 220 13% 18%;
+    --ring: 0 0% 98%;
+
+    --sidebar-background: 240 6% 10%;
+    --sidebar-foreground: 240 5% 96%;
+    --sidebar-primary: 253 91% 58%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 4% 16%;
+    --sidebar-accent-foreground: 240 5% 96%;
+    --sidebar-border: 240 4% 16%;
+    --sidebar-ring: 253 91% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
